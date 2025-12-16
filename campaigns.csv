@@ -1,0 +1,201 @@
+campaign_id,advertiser_id,campaign_type,budget
+1001,44,Search,6467
+1002,7,Performance Max,9607
+1003,78,Video,8513
+1004,57,Video,3099
+1005,60,Video,2672
+1006,16,Search,4638
+1007,25,Display,4418
+1008,10,Video,3610
+1009,67,Performance Max,9070
+1010,72,Display,6341
+1011,54,Display,4345
+1012,70,Display,6126
+1013,37,Display,3802
+1014,22,Search,7145
+1015,41,Display,8060
+1016,78,Video,8988
+1017,92,Display,4793
+1018,50,Search,6651
+1019,48,Search,1986
+1020,78,Video,3353
+1021,41,Video,9565
+1022,79,Performance Max,9026
+1023,46,Display,8213
+1024,88,Search,3602
+1025,17,Search,9631
+1026,29,Search,674
+1027,46,Video,1533
+1028,68,Performance Max,4343
+1029,67,Video,5559
+1030,79,Search,5418
+1031,47,Display,2483
+1032,1,Performance Max,9943
+1033,30,Display,3856
+1034,64,Display,9369
+1035,76,Video,1972
+1036,36,Display,6041
+1037,54,Display,5585
+1038,94,Search,902
+1039,34,Display,6978
+1040,3,Video,5979
+1041,85,Search,9146
+1042,84,Performance Max,3536
+1043,49,Search,5672
+1044,55,Search,7038
+1045,33,Video,8755
+1046,29,Performance Max,8401
+1047,56,Display,1158
+1048,83,Display,6124
+1049,32,Display,5659
+1050,29,Search,2090
+1051,95,Search,1707
+1052,75,Search,5552
+1053,9,Video,6016
+1054,100,Display,571
+1055,33,Video,9595
+1056,9,Performance Max,3952
+1057,85,Performance Max,967
+1058,78,Video,8231
+1059,51,Search,6194
+1060,80,Display,2132
+1061,42,Performance Max,3722
+1062,65,Search,6095
+1063,84,Performance Max,4691
+1064,25,Display,3978
+1065,21,Video,8384
+1066,45,Video,1889
+1067,16,Search,3594
+1068,31,Video,5594
+1069,92,Performance Max,5905
+1070,15,Video,552
+1071,20,Video,4115
+1072,27,Video,9430
+1073,87,Search,1991
+1074,8,Display,9069
+1075,100,Video,4938
+1076,54,Performance Max,9104
+1077,48,Search,8391
+1078,61,Search,5391
+1079,35,Display,6211
+1080,33,Display,9530
+1081,20,Display,4940
+1082,68,Search,1518
+1083,25,Video,4810
+1084,84,Performance Max,2047
+1085,95,Video,5849
+1086,39,Video,771
+1087,48,Search,8225
+1088,6,Video,7015
+1089,80,Search,4019
+1090,64,Performance Max,1633
+1091,88,Performance Max,2139
+1092,33,Performance Max,5280
+1093,43,Performance Max,3423
+1094,75,Performance Max,3148
+1095,67,Search,1754
+1096,89,Video,4468
+1097,99,Performance Max,4836
+1098,31,Display,3925
+1099,18,Video,1606
+1100,69,Video,8555
+1101,65,Search,9659
+1102,61,Video,8706
+1103,79,Display,9620
+1104,18,Video,9589
+1105,40,Search,1868
+1106,36,Video,9738
+1107,82,Performance Max,4374
+1108,29,Search,7506
+1109,23,Display,7177
+1110,39,Search,2744
+1111,42,Video,4260
+1112,75,Video,7786
+1113,78,Video,9862
+1114,71,Display,3925
+1115,26,Video,9343
+1116,49,Video,5176
+1117,51,Performance Max,7860
+1118,63,Display,5371
+1119,45,Search,1275
+1120,55,Performance Max,5909
+1121,1,Display,8955
+1122,87,Performance Max,8854
+1123,17,Display,2680
+1124,20,Performance Max,8810
+1125,10,Video,2802
+1126,93,Video,614
+1127,52,Search,9424
+1128,11,Video,9357
+1129,69,Search,4061
+1130,24,Search,4843
+1131,15,Search,5621
+1132,64,Video,8961
+1133,22,Performance Max,4712
+1134,47,Video,9754
+1135,4,Search,9103
+1136,57,Search,8346
+1137,89,Performance Max,8437
+1138,81,Search,9714
+1139,47,Display,1939
+1140,55,Video,745
+1141,80,Display,8294
+1142,72,Video,6672
+1143,15,Search,8294
+1144,78,Display,4662
+1145,16,Performance Max,1428
+1146,26,Display,5620
+1147,54,Display,4412
+1148,85,Display,2912
+1149,59,Display,6788
+1150,86,Video,881
+1151,30,Video,4873
+1152,45,Search,5519
+1153,38,Display,7986
+1154,23,Search,6712
+1155,92,Video,7986
+1156,55,Performance Max,2068
+1157,77,Video,7713
+1158,13,Display,4954
+1159,60,Display,3486
+1160,27,Video,3348
+1161,77,Search,4956
+1162,72,Search,5242
+1163,88,Display,2067
+1164,40,Performance Max,7035
+1165,44,Search,7795
+1166,77,Display,6007
+1167,39,Display,2960
+1168,92,Search,2179
+1169,70,Search,6198
+1170,99,Search,2275
+1171,34,Video,561
+1172,44,Performance Max,4295
+1173,27,Video,7764
+1174,57,Search,5574
+1175,70,Performance Max,5340
+1176,74,Video,1298
+1177,53,Search,6829
+1178,90,Video,7589
+1179,28,Search,4080
+1180,44,Search,9031
+1181,2,Search,7453
+1182,83,Display,1004
+1183,95,Performance Max,7708
+1184,97,Search,8178
+1185,27,Video,5001
+1186,85,Video,2031
+1187,31,Search,3721
+1188,65,Video,4459
+1189,23,Video,4377
+1190,99,Performance Max,3675
+1191,53,Display,1949
+1192,4,Search,569
+1193,71,Performance Max,2654
+1194,13,Search,7707
+1195,40,Search,8723
+1196,84,Performance Max,3865
+1197,49,Search,2586
+1198,62,Performance Max,6828
+1199,71,Performance Max,1992
+1200,14,Performance Max,7684
